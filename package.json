@@ -1,0 +1,42 @@
+{
+  "name": "luna-sf",
+  "version": "0.1.0",
+  "description": "A small TypeScript runtime for HTTP and Redis queue services.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "luna-sf": "./dist/runner.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepack": "npm run build",
+    "test": "npm run build && node --test test/*.test.js"
+  },
+  "keywords": ["typescript", "microservices", "express", "redis", "queue", "serverless"],
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "repository": { "type": "git", "url": "git+https://github.com/mhshahzad/luna-sf.git" },
+  "bugs": { "url": "https://github.com/mhshahzad/luna-sf/issues" },
+  "homepage": "https://github.com/mhshahzad/luna-sf#readme",
+  "dependencies": {
+    "express": "^4.19.2",
+    "ioredis": "^5.3.2"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.11.30",
+    "typescript": "^5.4.3"
+  }
+}
