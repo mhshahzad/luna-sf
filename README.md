@@ -2,6 +2,11 @@
 
 Luna SF is a compact TypeScript runtime for services triggered by HTTP requests or Redis queues. It intentionally does not include application schemas, business logic, cloud credentials, or database configuration.
 
+## Article
+
+For an in-depth look at the architecture and design decisions behind Luna SF, read the blog post:
+[Designing Luna SF: An Exploration into Lightweight Serverless Architecture](https://mhshahzad.com/blog/post/designing-luna-sf-an-exploration-into-lightweight-serverless-architecture-1)
+
 ## Install
 
 ```bash
